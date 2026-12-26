@@ -1,14 +1,20 @@
 # Production coordinator's starter kit
 
-A spreadsheet for running a small film or video shoot. Fill in the contacts, shoot days and scenes once, then pick a day and the call sheet fills itself in.
+A spreadsheet for running a small film or video shoot. Enter things once, then pick a day and it fills in the call sheet, the daily report and the handover between office and set.
+
+I have worked both in a production office and on set. The office worked 9 to 5, while the set could be shooting at night, and reporting what had been done each day took a lot of time. This kit is built around those two problems.
 
 ![Example call sheet](images/call-sheet.png)
+
+| Daily report | Handover |
+|---|---|
+| ![Example daily report](images/daily-report.png) | ![Example handover page](images/handover.png) |
 
 ## What's inside
 
 | File | Use it for |
 |---|---|
-| [production-kit.xlsx](production-kit.xlsx) | Contacts, shoot days, schedule and call sheet in one workbook |
+| [production-kit.xlsx](production-kit.xlsx) | Contacts, schedule, call sheet, daily report and handover in one workbook |
 | [guide.md](guide.md) | What to do and when, from the first contact list to wrap |
 | [airtable/](airtable) | The same example data as CSV files, to import into Airtable |
 
@@ -16,6 +22,8 @@ A spreadsheet for running a small film or video shoot. Fill in the contacts, sho
 
 - Works out each person's call time from the unit call.
 - Shows which cast members are needed on the chosen day.
+- Makes a one-page daily report: what was shot, what was not, and why.
+- Shows each team what is waiting for them when they start work, most urgent first.
 - Adds up scenes and script pages for each day.
 - Warns you when the rest between two shoot days is too short.
 

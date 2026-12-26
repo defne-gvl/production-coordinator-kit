@@ -1,0 +1,7 @@
+No.,Date,Time,From,To,Message,Urgency,Owner,Answer needed by,Status,Answer or decision
+1,2027-03-15,14:20,Set,Production office,The rain noise makes the waiting room unusable. Can we keep the location until day 2?,Now,Robin Example,"15 March, 16:00",Done,Yes. Location confirmed until midnight on 16 March.
+2,2027-03-15,16:30,Production office,Set,Taxis for day 2 are booked for 23:45. Tell us if wrap moves.,This week,Alex Demo,"16 March, 21:00",Done,Moved to 00:15 after the late wrap.
+3,2027-03-16,16:45,In-house production team,Set,We need two still photos from the gate scene for tomorrow's update.,Before next call,Alex Demo,"17 March, 10:00",Open,
+4,2027-03-16,23:55,Set,Production office,Wrapped at 23:50. The 09:00 call on day 3 gives 9 hours of rest. Can we move it?,Now,Robin Example,"17 March, 07:00",Open,
+5,2027-03-16,23:58,Set,Production office,One rain hose is broken and needs replacing before the next exterior.,This week,Jo Testman,19 March,Open,
+6,2027-03-16,23:59,Set,Everyone,Suitcase from scene 3 is packed for day 3. Do not return it yet.,Before next call,Mo Proefstuk,"17 March, 09:00",Open,
