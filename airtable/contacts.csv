@@ -1,0 +1,14 @@
+Type,Cast no.,Name,Department,Role,Phone,Email,Call offset (min),Dietary needs
+Cast,1,Noor Voorbeeld,Cast,MILA,+31 6 0000 0001,noor@example.com,-60,Vegetarian
+Cast,2,Sam Sample,Cast,JONAS,+31 6 0000 0002,sam@example.com,-45,
+Cast,3,Ada Placeholder,Cast,FERRY CAPTAIN,+31 6 0000 0003,ada@example.com,0,No nuts
+Crew,,Kim Fictief,Direction,Director,+31 6 0000 0004,kim@example.com,0,
+Crew,,Alex Demo,Direction,1st assistant director,+31 6 0000 0005,alex@example.com,-30,
+Crew,,Robin Example,Production,Production coordinator,+31 6 0000 0006,robin@example.com,-30,Vegan
+Crew,,Jo Testman,Production,Production assistant,+31 6 0000 0007,jo@example.com,-45,
+Crew,,Lee Mockup,Camera,Director of photography,+31 6 0000 0008,lee@example.com,0,
+Crew,,Bo Dummy,Camera,1st assistant camera,+31 6 0000 0009,bo@example.com,-15,
+Crew,,Max Specimen,Lighting,Gaffer,+31 6 0000 0010,max@example.com,-15,
+Crew,,Eli Stand-in,Sound,Sound recordist,+31 6 0000 0011,eli@example.com,0,Halal
+Crew,,Mo Proefstuk,Art,Production designer,+31 6 0000 0012,mo@example.com,-60,
+Crew,,Ira Draft,Costume and make-up,Costume and make-up,+31 6 0000 0013,ira@example.com,-75,

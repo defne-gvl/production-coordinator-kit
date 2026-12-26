@@ -1,0 +1,9 @@
+Shoot day,Order,Scene,INT/EXT,Day/Night,Set,What happens,Pages,Cast nos.,"Props, vehicles and special needs"
+1,1,3,EXT,Day,"Ferry terminal, quay",Mila runs for the ferry and misses it.,1.375,1,"Suitcase, ferry ticket"
+1,2,4,EXT,Day,"Ferry terminal, quay",Jonas offers her a coffee.,2.25,"1,2",Two takeaway cups
+1,3,7,INT,Day,Waiting room,They wait for news of the next crossing.,1.875,"1,2",Wall clock set to 16:10
+2,1,9,EXT,Dusk,"Ferry terminal, quay",The captain cancels the last ferry.,1.125,"1,2,3","Rain machine, captain's radio"
+2,2,10,EXT,Night,"Ferry terminal, gate",The gate closes. Jonas stays behind.,1.5,"1,2","Working gate, wet-down"
+2,3,11,INT,Night,Captain's cabin,The captain writes the log.,0.625,3,"Logbook, desk lamp"
+3,1,1,INT,Day,"Mila's flat, bedroom",Mila packs in a hurry.,0.875,1,Suitcase (same as scene 3)
+3,2,14,INT,Day,"Mila's flat, kitchen",Mila unpacks and finds the second ticket.,1.75,1,"Second ticket, suitcase"
